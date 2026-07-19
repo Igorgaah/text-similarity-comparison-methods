@@ -1,0 +1,10 @@
+scikit-learn
+sentence-transformers
+tensorflow
+thefuzz[speedup]
+python-Levenshtein
+pandas
+seaborn
+tqdm
+numpy
+matplotlib
